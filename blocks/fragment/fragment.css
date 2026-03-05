@@ -1,0 +1,31 @@
+/* Fragment Block - Content fragment loader */
+
+.fragment-wrapper {
+  padding: 0;
+  margin: 0;
+}
+
+.fragment.block {
+  padding: 0;
+  margin: 0;
+}
+
+/* Ensure fragment sections inherit standard spacing */
+.fragment .section {
+  padding: 32px 0;
+}
+
+.fragment .section:first-child {
+  padding-top: 0;
+}
+
+.fragment .section:last-child {
+  padding-bottom: 0;
+}
+
+/* Default content wrapper within fragments */
+.fragment .default-content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}

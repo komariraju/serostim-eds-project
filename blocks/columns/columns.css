@@ -1,0 +1,105 @@
+/* ==========================================================================
+   Columns Block
+   ========================================================================== */
+
+.columns {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Row */
+.columns .columns-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 24px;
+  align-items: stretch;
+}
+
+.columns .columns-row:last-child {
+  margin-bottom: 0;
+}
+
+/* Columns */
+.columns .columns-col {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* Column counts — explicit flex-basis for even distribution */
+.columns .columns-row[data-columns="2"] .columns-col {
+  flex: 1 1 calc(50% - 12px);
+}
+
+.columns .columns-row[data-columns="3"] .columns-col {
+  flex: 1 1 calc(33.333% - 16px);
+}
+
+.columns .columns-row[data-columns="4"] .columns-col {
+  flex: 1 1 calc(25% - 18px);
+}
+
+/* Image handling */
+.columns .columns-col picture {
+  display: block;
+}
+
+.columns .columns-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* Image-only column alignment */
+.columns .columns-col-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Text content spacing */
+.columns .columns-col h1,
+.columns .columns-col h2,
+.columns .columns-col h3,
+.columns .columns-col h4 {
+  margin-top: 0;
+  color: #003057;
+}
+
+.columns .columns-col p {
+  line-height: 1.6;
+  color: #333;
+}
+
+.columns .columns-col a {
+  color: #00857c;
+  text-decoration: underline;
+}
+
+.columns .columns-col a:hover,
+.columns .columns-col a:focus-visible {
+  color: #006b63;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .columns .columns-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .columns .columns-row[data-columns="2"] .columns-col,
+  .columns .columns-row[data-columns="3"] .columns-col,
+  .columns .columns-row[data-columns="4"] .columns-col {
+    flex: 1 1 100%;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* 4-column wraps to 2 on tablet */
+  .columns .columns-row[data-columns="4"] .columns-col {
+    flex: 1 1 calc(50% - 12px);
+  }
+}

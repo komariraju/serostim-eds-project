@@ -1,0 +1,113 @@
+/* ISI Block - Inline Important Safety Information */
+
+.isi-wrapper {
+  padding: 0;
+  margin: 0;
+}
+
+.isi.block {
+  border-top: 3px solid #003057;
+  padding: 32px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: var(--body-font-family, Arial, Helvetica, sans-serif);
+  color: #222;
+}
+
+/* Content wrapper */
+.isi .isi-content {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Headings */
+.isi .isi-content h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #003057;
+  margin: 0 0 12px;
+}
+
+.isi .isi-content h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #003057;
+  margin: 24px 0 8px;
+}
+
+.isi .isi-content h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  margin: 20px 0 8px;
+}
+
+/* Paragraphs */
+.isi .isi-content p {
+  margin: 0 0 12px;
+}
+
+/* Lists */
+.isi .isi-content ul,
+.isi .isi-content ol {
+  margin: 0 0 16px;
+  padding-left: 24px;
+}
+
+.isi .isi-content li {
+  margin-bottom: 6px;
+}
+
+/* Bold / strong warnings */
+.isi .isi-content strong {
+  font-weight: 700;
+}
+
+/* Links */
+.isi .isi-content a {
+  color: #003057;
+  text-decoration: underline;
+}
+
+.isi .isi-content a:hover {
+  color: #00508a;
+}
+
+/* Tables within ISI */
+.isi .isi-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+.isi .isi-content th,
+.isi .isi-content td {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.isi .isi-content th {
+  background-color: #f4f4f4;
+  font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .isi.block {
+    padding: 24px 16px;
+  }
+
+  .isi .isi-content {
+    font-size: 13px;
+  }
+
+  .isi .isi-content h2 {
+    font-size: 18px;
+  }
+
+  .isi .isi-content h3 {
+    font-size: 16px;
+  }
+}

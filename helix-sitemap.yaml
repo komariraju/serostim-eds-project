@@ -1,0 +1,5 @@
+sitemaps:
+  - origin: https://www.serostim.com
+    languages:
+      - hreflang: en
+        alternate: https://www.serostim.com/{path}

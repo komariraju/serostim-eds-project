@@ -1,0 +1,74 @@
+/*
+ * Lazy-loaded styles for Serostim.com
+ * Below-fold and audience-specific overrides
+ */
+
+/* Smooth scrolling for reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+  header,
+  footer,
+  .isi-tray,
+  .back-to-top,
+  .audience-gateway {
+    display: none !important;
+  }
+
+  main .section {
+    padding: 1rem 0;
+  }
+
+  a[href]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    color: #666;
+  }
+}
+
+/* Selection color */
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+/* External link indicator */
+a.external-link::after {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-left: 4px;
+  background-image: url('/icons/external-link.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  vertical-align: middle;
+}
+
+/* Audience-specific color adjustments */
+body.audience-hcp .section.audience-accent {
+  border-left: 4px solid var(--color-secondary);
+}
+
+body.audience-patient .section.audience-accent {
+  border-left: 4px solid var(--color-primary);
+}

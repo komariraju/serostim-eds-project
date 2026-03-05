@@ -1,0 +1,20 @@
+{
+  "name": "@emd-serono/serostim-eds",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Adobe Edge Delivery Services project for Serostim.com",
+  "scripts": {
+    "lint:js": "eslint . --ext .js",
+    "lint:css": "stylelint blocks/**/*.css styles/**/*.css",
+    "lint": "npm run lint:js && npm run lint:css",
+    "start": "aem up"
+  },
+  "devDependencies": {
+    "@aem-live/aem-cli": "^18",
+    "eslint": "^8",
+    "eslint-config-airbnb-base": "^15",
+    "eslint-plugin-import": "^2",
+    "stylelint": "^16",
+    "stylelint-config-standard": "^36"
+  }
+}

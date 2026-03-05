@@ -1,0 +1,77 @@
+{
+  "filters": [
+    {
+      "id": "section",
+      "components": [
+        "hero",
+        "columns",
+        "cards",
+        "accordion",
+        "tabs",
+        "callout",
+        "audience-content",
+        "isi-tray",
+        "title",
+        "image",
+        "button"
+      ]
+    },
+    {
+      "id": "hero",
+      "components": [
+        "title",
+        "image",
+        "button"
+      ]
+    },
+    {
+      "id": "columns",
+      "components": [
+        "title",
+        "image",
+        "button",
+        "cards",
+        "callout"
+      ]
+    },
+    {
+      "id": "cards",
+      "components": [
+        "title",
+        "image",
+        "button"
+      ]
+    },
+    {
+      "id": "accordion",
+      "components": [
+        "title",
+        "image",
+        "button"
+      ]
+    },
+    {
+      "id": "tabs",
+      "components": [
+        "title",
+        "image",
+        "button",
+        "columns",
+        "cards",
+        "callout"
+      ]
+    },
+    {
+      "id": "audience-content",
+      "components": [
+        "title",
+        "image",
+        "button",
+        "columns",
+        "cards",
+        "accordion",
+        "callout"
+      ]
+    }
+  ]
+}

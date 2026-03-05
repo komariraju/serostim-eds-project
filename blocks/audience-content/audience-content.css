@@ -1,0 +1,60 @@
+/* Audience Content - Conditional content visibility */
+
+.audience-content-wrapper {
+  padding: 0;
+  margin: 0;
+}
+
+.audience-content.block {
+  padding: 0;
+}
+
+.audience-content .audience-content-inner {
+  /* Inherits parent styling */
+}
+
+/*
+ * Visibility rules:
+ * - HCP content is visible only when body has audience-hcp class
+ * - Patient content is visible only when body has audience-patient class
+ * - If no audience class is set (gateway not yet completed), hide all audience content
+ */
+
+/* Hide by default when no audience is set */
+.audience-content[data-audience="hcp"],
+.audience-content[data-audience="patient"] {
+  display: none;
+}
+
+/* Show HCP content when HCP audience is active */
+body.audience-hcp .audience-content[data-audience="hcp"] {
+  display: block;
+}
+
+/* Show Patient content when Patient audience is active */
+body.audience-patient .audience-content[data-audience="patient"] {
+  display: block;
+}
+
+/* Content typography */
+.audience-content .audience-content-inner p {
+  margin: 0 0 16px;
+  line-height: 1.6;
+}
+
+.audience-content .audience-content-inner h2,
+.audience-content .audience-content-inner h3,
+.audience-content .audience-content-inner h4 {
+  color: #003057;
+}
+
+.audience-content .audience-content-inner ul,
+.audience-content .audience-content-inner ol {
+  margin: 0 0 16px;
+  padding-left: 24px;
+}
+
+.audience-content .audience-content-inner li {
+  margin-bottom: 6px;
+  line-height: 1.6;
+}

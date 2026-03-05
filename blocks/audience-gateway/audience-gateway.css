@@ -1,0 +1,166 @@
+/* Audience Gateway - Full-screen audience selector */
+
+.audience-gateway-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+}
+
+/* Overlay backdrop */
+.audience-gateway-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0 48 87 / 92%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: gateway-fade-in 0.4s ease;
+}
+
+@keyframes gateway-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Closing animation */
+.audience-gateway--closing {
+  animation: gateway-fade-out 0.3s ease forwards;
+}
+
+@keyframes gateway-fade-out {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+/* Card */
+.audience-gateway-card {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 48px 40px;
+  max-width: 560px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 8px 40px rgb(0 0 0 / 30%);
+  animation: gateway-card-in 0.5s ease 0.1s both;
+}
+
+@keyframes gateway-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Title */
+.audience-gateway-title {
+  font-family: var(--heading-font-family, Georgia, 'Times New Roman', serif);
+  font-size: 28px;
+  font-weight: 700;
+  color: #003057;
+  margin: 0 0 12px;
+  line-height: 1.3;
+}
+
+/* Subtitle */
+.audience-gateway-subtitle {
+  font-family: var(--body-font-family, Arial, Helvetica, sans-serif);
+  font-size: 16px;
+  color: #555;
+  margin: 0 0 32px;
+  line-height: 1.5;
+}
+
+/* Button container */
+.audience-gateway-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+/* Buttons */
+.audience-gateway-btn {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  padding: 16px 24px;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: var(--body-font-family, Arial, Helvetica, sans-serif);
+  border: 2px solid #003057;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+  line-height: 1.3;
+}
+
+.audience-gateway-btn:focus-visible {
+  outline: 3px solid #0078d4;
+  outline-offset: 2px;
+}
+
+/* HCP button - filled */
+.audience-gateway-btn--hcp {
+  background-color: #003057;
+  color: #fff;
+}
+
+.audience-gateway-btn--hcp:hover {
+  background-color: #00508a;
+  transform: translateY(-1px);
+}
+
+/* Patient button - outlined */
+.audience-gateway-btn--patient {
+  background-color: #fff;
+  color: #003057;
+}
+
+.audience-gateway-btn--patient:hover {
+  background-color: #003057;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .audience-gateway-card {
+    padding: 32px 24px;
+  }
+
+  .audience-gateway-title {
+    font-size: 22px;
+  }
+
+  .audience-gateway-subtitle {
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+
+  .audience-gateway-btn {
+    font-size: 14px;
+    padding: 14px 20px;
+  }
+}

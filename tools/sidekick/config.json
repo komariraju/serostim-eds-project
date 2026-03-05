@@ -1,0 +1,12 @@
+{
+  "project": "Serostim",
+  "host": "www.serostim.com",
+  "plugins": [
+    {
+      "id": "audience-toggle",
+      "title": "Toggle Audience",
+      "environments": ["preview", "live"],
+      "url": "/tools/sidekick/audience-toggle.html"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+/*
+ * Web Font Declarations for Serostim.com
+ * Using system font stack by default.
+ * Add custom @font-face declarations here if brand fonts are provided.
+ */
+
+/* Example custom font (uncomment and update when brand fonts are available):
+@font-face {
+  font-family: 'EMD Serono';
+  src: url('/fonts/emd-serono-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'EMD Serono';
+  src: url('/fonts/emd-serono-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+*/

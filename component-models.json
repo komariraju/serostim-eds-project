@@ -1,0 +1,282 @@
+{
+  "groups": [
+    {
+      "title": "Blocks",
+      "id": "blocks",
+      "components": [
+        {
+          "title": "Hero",
+          "id": "hero",
+          "model": {
+            "id": "hero",
+            "fields": [
+              {
+                "component": "select",
+                "name": "variant",
+                "value": "",
+                "label": "Variant",
+                "options": [
+                  { "name": "Default", "value": "" },
+                  { "name": "Full Width", "value": "full-width" },
+                  { "name": "Centered", "value": "centered" },
+                  { "name": "With Video", "value": "video" }
+                ]
+              },
+              {
+                "component": "reference",
+                "name": "image",
+                "label": "Background Image",
+                "multi": false,
+                "valueType": "string"
+              },
+              {
+                "component": "richtext",
+                "name": "heading",
+                "label": "Heading",
+                "valueType": "string"
+              },
+              {
+                "component": "richtext",
+                "name": "description",
+                "label": "Description",
+                "valueType": "string"
+              },
+              {
+                "component": "text",
+                "name": "ctaLabel",
+                "label": "CTA Label",
+                "valueType": "string"
+              },
+              {
+                "component": "text",
+                "name": "ctaLink",
+                "label": "CTA Link",
+                "valueType": "string"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Columns",
+          "id": "columns",
+          "model": {
+            "id": "columns",
+            "fields": [
+              {
+                "component": "select",
+                "name": "columns",
+                "value": "2",
+                "label": "Number of Columns",
+                "options": [
+                  { "name": "2 Columns", "value": "2" },
+                  { "name": "3 Columns", "value": "3" },
+                  { "name": "4 Columns", "value": "4" }
+                ]
+              },
+              {
+                "component": "select",
+                "name": "layout",
+                "value": "",
+                "label": "Layout",
+                "options": [
+                  { "name": "Default (Equal)", "value": "" },
+                  { "name": "Wide Left", "value": "wide-left" },
+                  { "name": "Wide Right", "value": "wide-right" }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Cards",
+          "id": "cards",
+          "model": {
+            "id": "cards",
+            "fields": [
+              {
+                "component": "reference",
+                "name": "image",
+                "label": "Card Image",
+                "multi": false,
+                "valueType": "string"
+              },
+              {
+                "component": "richtext",
+                "name": "heading",
+                "label": "Card Heading",
+                "valueType": "string"
+              },
+              {
+                "component": "richtext",
+                "name": "description",
+                "label": "Card Description",
+                "valueType": "string"
+              },
+              {
+                "component": "text",
+                "name": "linkUrl",
+                "label": "Link URL",
+                "valueType": "string"
+              },
+              {
+                "component": "text",
+                "name": "linkText",
+                "label": "Link Text",
+                "valueType": "string"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Accordion",
+          "id": "accordion",
+          "model": {
+            "id": "accordion",
+            "fields": [
+              {
+                "component": "text",
+                "name": "heading",
+                "label": "Accordion Heading",
+                "valueType": "string"
+              },
+              {
+                "component": "richtext",
+                "name": "content",
+                "label": "Accordion Content",
+                "valueType": "string"
+              },
+              {
+                "component": "boolean",
+                "name": "expanded",
+                "label": "Expanded by Default",
+                "valueType": "boolean"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Tabs",
+          "id": "tabs",
+          "model": {
+            "id": "tabs",
+            "fields": [
+              {
+                "component": "text",
+                "name": "tabLabel",
+                "label": "Tab Label",
+                "valueType": "string"
+              },
+              {
+                "component": "richtext",
+                "name": "tabContent",
+                "label": "Tab Content",
+                "valueType": "string"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Callout",
+          "id": "callout",
+          "model": {
+            "id": "callout",
+            "fields": [
+              {
+                "component": "select",
+                "name": "variant",
+                "value": "",
+                "label": "Variant",
+                "options": [
+                  { "name": "Default", "value": "" },
+                  { "name": "Info", "value": "info" },
+                  { "name": "Warning", "value": "warning" },
+                  { "name": "Success", "value": "success" },
+                  { "name": "Highlight", "value": "highlight" }
+                ]
+              },
+              {
+                "component": "richtext",
+                "name": "heading",
+                "label": "Callout Heading",
+                "valueType": "string"
+              },
+              {
+                "component": "richtext",
+                "name": "content",
+                "label": "Callout Content",
+                "valueType": "string"
+              },
+              {
+                "component": "reference",
+                "name": "icon",
+                "label": "Icon",
+                "multi": false,
+                "valueType": "string"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Audience Content",
+          "id": "audience-content",
+          "model": {
+            "id": "audience-content",
+            "fields": [
+              {
+                "component": "select",
+                "name": "audience",
+                "value": "hcp",
+                "label": "Audience",
+                "options": [
+                  { "name": "Healthcare Professional (HCP)", "value": "hcp" },
+                  { "name": "Patient", "value": "patient" },
+                  { "name": "Caregiver", "value": "caregiver" },
+                  { "name": "All", "value": "all" }
+                ]
+              },
+              {
+                "component": "richtext",
+                "name": "content",
+                "label": "Content",
+                "valueType": "string"
+              }
+            ]
+          }
+        },
+        {
+          "title": "ISI Tray",
+          "id": "isi-tray",
+          "model": {
+            "id": "isi-tray",
+            "fields": [
+              {
+                "component": "richtext",
+                "name": "heading",
+                "label": "ISI Heading",
+                "valueType": "string"
+              },
+              {
+                "component": "richtext",
+                "name": "summary",
+                "label": "ISI Summary (Collapsed View)",
+                "valueType": "string"
+              },
+              {
+                "component": "richtext",
+                "name": "fullContent",
+                "label": "Full ISI Content",
+                "valueType": "string"
+              },
+              {
+                "component": "boolean",
+                "name": "stickyEnabled",
+                "label": "Sticky on Scroll",
+                "valueType": "boolean"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
